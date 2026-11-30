@@ -1,0 +1,30 @@
+# Datasets: never committed (README explains how to download them)
+dataset/*
+!dataset/.gitkeep
+
+# Run logs, saved states and the analysis (rebuilt by the scripts)
+results/
+*.pkl
+
+# Generated synthetic graphs (rebuilt by scripts/make_synthetic.py),
+# but keep each block's check report
+data/synthetic/*/*.npz
+!data/synthetic/*/check_report.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# PyCharm settings
+.idea/
