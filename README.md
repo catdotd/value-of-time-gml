@@ -1,7 +1,5 @@
 # How Much Is Time Worth When Labels Are Scarce in Temporal Graphs?
 
-GSU - CSC 8741 Graph Machine Learning, Fall 2026.
-
 This project measures how much temporal graph models gain from event timestamps when only a few labels are available, and how that gain changes as the timing signal moves away from the node being predicted. On synthetic graphs, the class of each target depends only on the timing of one node's events, at distance 0, 1 or 2 from the target. On MOOC, the models predict which students drop out. The models are TGAT, TGN and GraphMixer, compared with three baselines: a GRU over the target's own events, a classifier on node features only, and GraphSAGE on the graph without timestamps. Each model is trained with 1, 5, 20 or 50 labels per class and with full supervision, under three time conditions: full timestamps, event order only, and time removed.
 
 The repository holds the code, the pilot and experiment scripts, and the tests. The datasets and the results are not included.
